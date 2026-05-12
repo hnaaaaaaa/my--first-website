@@ -1,0 +1,88 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+}
+
+.biar-nurut {
+    background-color: lavenderblush;
+}
+
+.navbar-container {
+    background-color: powderblue;
+    width: 100%;
+    height: 17vh;
+}
+
+.uln {
+    display: flex;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.lin {
+    border: 2px solid #89C391;
+    border-radius: 8px;
+    background-color: bisque;
+    list-style-type: none;
+    padding: 20px;
+    margin: 5px;
+    color:#89C391
+}
+
+.lin:hover {
+    background-color: #CFBED0;
+    transition: .5s ease-in-out;
+    transition-delay: .3s;
+    border-radius: 8px;
+}
+
+.tombol {
+    color: #89C391;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+.content-cenah {
+    background-color: pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 73vh;
+}
+
+.a-content {
+    background-color:antiquewhite;
+    color: #83394A;
+    text-decoration: none;
+    font-size: 20px;
+    width: 520px;
+    height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 80px;
+    box-shadow: box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);;
+}
+
+.meng {
+    width: 60%;
+    height:60%;
+}
+
+.anjay-mabar {
+    height: 10vh;
+    background-color: powderblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hanhan {
+    font-size: 20px;
+    color: #fffef0
+}
